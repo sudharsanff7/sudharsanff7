@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="336" viewBox="0 0 1120 336" role="img" aria-labelledby="title desc">
+<title id="title">Sudharsan — Full-stack developer</title><desc id="desc">Four floating isometric layers in mint and blue beside Sudharsan’s name.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4" gradientUnits="objectBoundingBox"><stop stop-color="#10172c"/><stop offset=".6" stop-color="#17283d"/><stop offset="1" stop-color="#173849"/></linearGradient>
+<linearGradient id="layer0" x2="1" y2="1"><stop stop-color="#507599"/><stop offset="1" stop-color="#344960"/></linearGradient>
+<linearGradient id="layer1" x2="1" y2="1"><stop stop-color="#5790a7"/><stop offset="1" stop-color="#3c677d"/></linearGradient>
+<linearGradient id="layer2" x2="1" y2="1"><stop stop-color="#71abba"/><stop offset="1" stop-color="#437a91"/></linearGradient>
+<linearGradient id="layer3" x2="1" y2="1"><stop stop-color="#b4f2d9"/><stop offset="1" stop-color="#6ebbbb"/></linearGradient>
+<clipPath id="frame"><rect width="1120" height="336" rx="20"/></clipPath>
+<pattern id="grid" width="56" height="26" patternUnits="userSpaceOnUse"><path d="M0 0l56 26m0-26L0 26" stroke="#85b5c4" stroke-opacity=".15" stroke-width=".7"/></pattern>
+<style>.plate{animation:float 5.6s ease-in-out infinite}.p1{animation-delay:-.45s}.p2{animation-delay:-.9s}.p3{animation-delay:-1.35s}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@media(prefers-reduced-motion:reduce){.plate{animation:none}}</style></defs>
+<g clip-path="url(#frame)"><rect width="1120" height="336" fill="url(#bg)"/>
+<path d="M640 233 960 85l280 127-325 151z" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="62" y="99" fill="#a7dfd3" font-family="Consolas,monospace" font-size="20">@sudharsanff7</text>
+<text x="57" y="188" font-size="84" letter-spacing="-4" font-weight="700" fill="#f3f5ef">Sudharsan</text>
+<text x="63" y="239" font-size="31" fill="#d4dfe6">Full-stack developer</text></g>
+<ellipse cx="900" cy="272" rx="79" ry="12" fill="#081725" opacity=".4"/><g class="plate p0">
+<path d="M793 220l107 47v9l-107 -47z" fill="#244668"/>
+<path d="M900 267l107 -47v9l-107 47z" fill="#23435e"/>
+<polygon points="793,220 900,173 1007,220 900,267" fill="url(#layer0)" stroke="#6793ae" stroke-width="1.4"/>
+</g>
+<g class="plate p1">
+<path d="M793 189l107 47v9l-107 -47z" fill="#255c7a"/>
+<path d="M900 236l107 -47v9l-107 47z" fill="#23435e"/>
+<polygon points="793,189 900,142 1007,189 900,236" fill="url(#layer1)" stroke="#77b4ca" stroke-width="1.4"/>
+</g>
+<g class="plate p2">
+<path d="M793 158l107 47v9l-107 -47z" fill="#256c89"/>
+<path d="M900 205l107 -47v9l-107 47z" fill="#23435e"/>
+<polygon points="793,158 900,111 1007,158 900,205" fill="url(#layer2)" stroke="#83ccd4" stroke-width="1.4"/>
+</g>
+<g class="plate p3">
+<path d="M793 127l107 47v9l-107 -47z" fill="#4497a5"/>
+<path d="M900 174l107 -47v9l-107 47z" fill="#23435e"/>
+<polygon points="793,127 900,80 1007,127 900,174" fill="url(#layer3)" stroke="#b0eee2" stroke-width="1.4"/>
+<g fill="none" stroke="#123e51" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="m876 119-13 8 17 5m37-11 16 5-14 8m-16-19-9 23"/></g></g></g></svg>
