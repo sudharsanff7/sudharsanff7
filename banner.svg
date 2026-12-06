@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+
+  <circle cx="80" cy="60" r="100" fill="#22d3ee" opacity="0.05"/>
+  <circle cx="1130" cy="280" r="140" fill="#22d3ee" opacity="0.05"/>
+
+  <path d="M30 100 V30 H250" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+  <path d="M950 290 H1170 V220" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+
+  <text x="600" y="135"
+    text-anchor="middle"
+    font-family="Arial Black, Arial, sans-serif"
+    font-weight="900"
+    font-size="75"
+    letter-spacing="6"
+    fill="none"
+    stroke="#22d3ee"
+    stroke-width="0.9">
+    SUDHARSAN S
+  </text>
+
+  <text x="600" y="195"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="27"
+    fill="#22d3ee">
+    Full Stack Developer | Java Developer
+  </text>
+
+  <text x="600" y="240"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="19"
+    letter-spacing="5"
+    fill="#94a3b8">
+    Code. Create. Innovate.
+  </text>
+
+  <rect x="470" y="268" width="260" height="3" rx="1.5" fill="#22d3ee"/>
+</svg>
